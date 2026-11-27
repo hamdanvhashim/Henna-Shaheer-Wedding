@@ -52,7 +52,7 @@ svg.fl{fill:none;stroke:var(--brown);stroke-width:1.2;stroke-linecap:round;strok
 
 /* ---------- hero: names sit in the clear left zone, flower art lives on the right edge ---------- */
 main{max-width:520px;margin:0 auto;position:relative}
-.hero{min-height:100vh;position:relative;padding:11vh 8% 12vh;display:flex;flex-direction:column;align-items:flex-start;overflow:hidden}
+.hero{min-height:100vh;position:relative;padding:11vh 8% 3vh;display:flex;flex-direction:column;align-items:flex-start;overflow:hidden}
 .hero .big{position:absolute;top:0;bottom:0;right:0;width:34%;height:100%;opacity:.8;pointer-events:none}
 .hero>*:not(.big){position:relative;z-index:2}
 .bis{align-self:center;font-size:1.9rem;transition-delay:.4s}
@@ -74,6 +74,7 @@ main{max-width:520px;margin:0 auto;position:relative}
 
 /* ---------- sections ---------- */
 section.s{position:relative;padding:90px 8%;text-align:center;overflow:hidden}
+.hero+section.s{padding-top:28px}
 section.s .wm{position:absolute;left:50%;top:50%;width:130%;transform:translate(-50%,-50%) rotate(-12deg);opacity:.07;pointer-events:none}
 section.s>*:not(.wm){position:relative}
 h3.t{font-family:'EB Garamond',serif;font-weight:400;font-size:1.5rem;letter-spacing:.12em;text-transform:uppercase;margin-bottom:18px}
